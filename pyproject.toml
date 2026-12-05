@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-mini-tools"
+version = "0.0.0"
+description = "Small command-line tools built on the xAI API. Not implemented yet."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+xpost2zh = "grok_mini_tools.xpost2zh:main"
+skill-lint = "grok_mini_tools.skill_lint:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
